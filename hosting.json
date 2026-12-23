@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/crvouga-organization/personal/main/packages/infra/app/hosting.schema.json",
+  "services": {
+    "todo-app": {
+      "build": {
+        "dockerfile": "./Dockerfile",
+        "context": "."
+      },
+      "hostname": "todo.chrisvouga.dev",
+      "port": 8080,
+      "env": {
+        "PORT": "8080"
+      }
+    }
+  }
+}
