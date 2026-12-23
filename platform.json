@@ -1,0 +1,15 @@
+{
+  "services": {
+    "todo-app": {
+      "build": {
+        "dockerfile": "./Dockerfile",
+        "context": "."
+      },
+      "hostname": "todo.chrisvouga.dev",
+      "port": 8080,
+      "env": {
+        "PORT": "8080"
+      }
+    }
+  }
+}
