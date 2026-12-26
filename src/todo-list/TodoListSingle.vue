@@ -239,7 +239,7 @@ export default defineComponent({
 
       const byId = got.data.items.reduce<Data["itemById"]>(
         (byId, item) => ({ ...byId, [item.id]: item }),
-        {}
+        {},
       );
       this.itemById = { ...this.itemById, ...byId };
     },

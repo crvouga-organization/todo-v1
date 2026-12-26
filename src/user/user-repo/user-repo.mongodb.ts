@@ -26,7 +26,7 @@ const makeRepo = ({ db }: { db: Db }): Repo => {
               emailAddress: params.updated.emailAddress,
               avatarSeed: params.updated.avatarSeed,
             },
-          }
+          },
         );
 
         return Ok(null);

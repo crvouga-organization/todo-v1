@@ -26,7 +26,7 @@ import AutocompleteTest from "./AutocompleteTest.vue";
     class="flex flex-col items-center justify-center max-w-xl w-full h-full mx-auto pb-12"
   >
     <AutocompleteTest v-if="false" />
- 
+
     <RouterView v-if="true" />
   </div>
 </template>

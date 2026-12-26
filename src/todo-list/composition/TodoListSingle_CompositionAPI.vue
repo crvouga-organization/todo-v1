@@ -124,17 +124,17 @@ watch([statusPost, statusDelete, statusPatch, filter, sort], () => {
       </div>
 
       <p
-        v-if="(visibleItems.length = 0)"
+        v-if="visibleItems.length = 0"
         class="opacity-75 h-64 text-xl font-bold flex items-center justify-center"
       >
         {{
           visibleItems.length === 0
             ? "There is nothing todo"
             : filter === "Active"
-            ? "All items are completed"
-            : filter === "Completed"
-            ? "No items are completed"
-            : "There is nothing todo."
+              ? "All items are completed"
+              : filter === "Completed"
+                ? "No items are completed"
+                : "There is nothing todo."
         }}
       </p>
 

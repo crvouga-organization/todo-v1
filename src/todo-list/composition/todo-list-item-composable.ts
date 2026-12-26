@@ -43,7 +43,7 @@ export const useTodoItems = () => {
 
     todoItems.value = todoItems.value
       .filter((item) =>
-        result.data.items.every((newItem) => newItem.id !== item.id)
+        result.data.items.every((newItem) => newItem.id !== item.id),
       )
       .concat(result.data.items);
     statusGet.value = { type: "Ok", params, data: result.data.items };
@@ -64,7 +64,7 @@ export const useTodoItems = () => {
     }
 
     todoItems.value = todoItems.value.filter(
-      (item) => item.id !== params.itemId
+      (item) => item.id !== params.itemId,
     );
     statusDelete.value = { type: "NotAsked" };
   };

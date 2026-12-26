@@ -36,7 +36,7 @@ export const useQuery = <TError, TData>({
   const isErr = computed(() => status.value.type === "Err");
   const isOk = computed(() => status.value.type === "Ok");
   const data = computed(() =>
-    status.value.type === "Ok" ? status.value.data : undefined
+    status.value.type === "Ok" ? status.value.data : undefined,
   );
 
   const mapOk = <T>(fallback: T, mapper: (data: TData) => T): Ref<T> =>
@@ -98,7 +98,7 @@ export const useMutation = <TParams, TError, TData>({
   const isErr = computed(() => status.value.type === "Err");
   const isOk = computed(() => status.value.type === "Ok");
   const data = computed(() =>
-    status.value.type === "Ok" ? status.value.data : undefined
+    status.value.type === "Ok" ? status.value.data : undefined,
   );
 
   const mapOk = <T>(fallback: T, mapper: (data: TData) => T): Ref<T> =>

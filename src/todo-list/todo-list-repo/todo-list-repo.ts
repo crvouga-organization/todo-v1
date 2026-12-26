@@ -21,7 +21,7 @@ export type Repo = {
       params: {
         sort: TodoListSort;
         userId: string;
-      } & Pagination
+      } & Pagination,
     ) => Promise<
       Result<
         string,
