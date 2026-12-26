@@ -139,7 +139,7 @@ export default defineComponent({
           ...byId,
           [item.id]: item,
         }),
-        {}
+        {},
       );
       this.listById = { ...this.listById, ...byId };
       this.totalCount = result.data.totalCount;

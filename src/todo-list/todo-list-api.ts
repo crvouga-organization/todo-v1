@@ -45,7 +45,7 @@ export const post = async ({
 };
 
 export const getAll = async (
-  dirty: TodoListGetParams
+  dirty: TodoListGetParams,
 ): Promise<Result<string, TodoListGot>> => {
   const result = await Api.get({
     endpoint: endpoints["/todo-list"],
@@ -66,7 +66,7 @@ export const getAll = async (
 };
 
 export const delete_ = async (
-  params: TodoListDeleteParams
+  params: TodoListDeleteParams,
 ): Promise<Result<string, undefined>> => {
   const parsed = TodoListDeleteParams.safeParse(params);
 
@@ -88,7 +88,7 @@ export const delete_ = async (
 
 export const patch = async (
   params: TodoListPatchParams,
-  body: TodoListPatchBody
+  body: TodoListPatchBody,
 ): Promise<Result<string, undefined>> => {
   const result = await Api.patch({
     endpoint: endpoints["/todo-list"],
@@ -125,7 +125,7 @@ export const getOne = async (params: {
 };
 
 const postSeed = async (
-  body: TodoSeedPostBody
+  body: TodoSeedPostBody,
 ): Promise<Result<string, null>> => {
   const posted = await Api.post({
     endpoint: endpoints["/todo-list-seed"],

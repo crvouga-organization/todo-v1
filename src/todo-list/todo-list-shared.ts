@@ -222,7 +222,7 @@ export const TodoListGetParams = z.intersection(
     userId: z.string().uuid(),
     sort: TodoListSort,
   }),
-  Pagination
+  Pagination,
 );
 
 export type TodoListGetParams = z.infer<typeof TodoListGetParams>;
@@ -232,7 +232,7 @@ export const TodoListGot = z.intersection(
     items: z.array(TodoListGotItem),
     totalCount: z.number(),
   }),
-  Pagination
+  Pagination,
 );
 export type TodoListGot = z.infer<typeof TodoListGot>;
 
@@ -250,7 +250,7 @@ export type TodoListPatchBody = z.infer<typeof TodoListPatchBody>;
 
 export const applyPatchTodoList = (
   list: TodoList,
-  patch: TodoListPatchBody
+  patch: TodoListPatchBody,
 ): TodoList => {
   return {
     userId: list.userId,

@@ -325,7 +325,7 @@ const useUserCrudApi = ({
 
     if (insertedSessionResult.type === "Err") {
       console.error(
-        `User ${userNew.id} created, but failed to create session: ${insertedSessionResult.error}`
+        `User ${userNew.id} created, but failed to create session: ${insertedSessionResult.error}`,
       );
       res
         .status(StatusCode.ServerError)

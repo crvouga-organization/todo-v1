@@ -32,7 +32,7 @@ export const patch = async ({
 };
 
 export const delete_ = async (
-  params: TodoItemDeleteParams
+  params: TodoItemDeleteParams,
 ): Promise<Result<string, null>> => {
   const parsed = TodoItemDeleteParams.safeParse(params);
 
@@ -53,7 +53,7 @@ export const delete_ = async (
 };
 
 export const get = async (
-  dirty: TodoItemGetParams
+  dirty: TodoItemGetParams,
 ): Promise<Result<string, TodoItemGot>> => {
   const parsedParams = TodoItemGetParams.safeParse(dirty);
 

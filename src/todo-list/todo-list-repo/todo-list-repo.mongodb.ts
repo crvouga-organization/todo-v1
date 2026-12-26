@@ -46,7 +46,7 @@ export const makeRepo = ({ db }: { db: Db }): Repo => {
                 isCompleted: params.updated.isCompleted,
                 text: params.updated.text,
               },
-            }
+            },
           );
           return Ok(null);
         } catch (error) {
@@ -140,7 +140,7 @@ export const makeRepo = ({ db }: { db: Db }): Repo => {
             {
               activeCount: 0,
               completedCount: 0,
-            }
+            },
           );
 
           ret.push({ ...list, ...stats });
@@ -167,7 +167,7 @@ export const makeRepo = ({ db }: { db: Db }): Repo => {
             $set: {
               title: updated.title,
             },
-          }
+          },
         );
 
         return Ok(null);

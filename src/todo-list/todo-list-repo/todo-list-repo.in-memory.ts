@@ -49,7 +49,7 @@ const repo: Repo = {
   list: {
     deleteById: async (params) => {
       const items = Array.from(itemMap.values()).filter(
-        (item) => item.listId === params.id
+        (item) => item.listId === params.id,
       );
       for (const item of items) {
         itemMap.delete(item.id);
@@ -69,7 +69,7 @@ const repo: Repo = {
 
     findManyWithStats: async (params) => {
       const filtered = Array.from(listMap.values()).filter(
-        (list) => list.userId === params.userId
+        (list) => list.userId === params.userId,
       );
       const lists = filtered
         .sort(listSorter({ sort: params.sort }))
@@ -89,7 +89,7 @@ const repo: Repo = {
             {
               activeCount: 0,
               completedCount: 0,
-            }
+            },
           );
 
           return { ...list, ...stats };
@@ -117,7 +117,7 @@ const repo: Repo = {
 
   deleteByUserId: async (params) => {
     const lists = Array.from(listMap.values()).filter(
-      (list) => list.userId === params.userId
+      (list) => list.userId === params.userId,
     );
 
     for (const list of lists) {
@@ -125,7 +125,7 @@ const repo: Repo = {
     }
 
     const items = Array.from(itemMap.values()).filter((item) =>
-      lists.some((list) => item.listId === list.id)
+      lists.some((list) => item.listId === list.id),
     );
 
     for (const item of items) {

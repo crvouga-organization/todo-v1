@@ -3,7 +3,7 @@ import path from "path";
 import { Db, MongoClient } from "mongodb";
 
 export const getMongoDbClient = async (
-  impl: "durable" | "in-memory"
+  impl: "durable" | "in-memory",
 ): Promise<Db> => {
   switch (impl) {
     case "durable":

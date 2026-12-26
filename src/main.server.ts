@@ -25,7 +25,7 @@ app.use(
     parseUndefined: true,
     parseBoolean: true,
     parseNumber: true,
-  })
+  }),
 );
 pubSubInMemory.sub((event) => {
   console.log("App Event", event);

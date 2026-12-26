@@ -98,7 +98,7 @@ export default defineComponent({
       this.statusPatch = { type: "Loading" };
       const result = await TodoListApi.patch(
         { listId: this.listId },
-        { title: this.status.title }
+        { title: this.status.title },
       );
       if (result.type === "Err") {
         this.statusPatch = { type: "Err", error: result.error };

@@ -47,7 +47,7 @@ export const fetchCurrentUser = async () => {
   if (gotSession.type === "Err") {
     console.log(
       "fetchCurrentUser: Session error, user is logged out",
-      gotSession.error
+      gotSession.error,
     );
     userStore.currentUser = { type: "LoggedOut" };
     return gotSession;
@@ -55,7 +55,7 @@ export const fetchCurrentUser = async () => {
 
   console.log(
     "fetchCurrentUser: Session found, user ID:",
-    gotSession.data.userId
+    gotSession.data.userId,
   );
   const currentUserLoading: UserStore["currentUser"] = {
     type: "LoggedIn",
@@ -81,7 +81,7 @@ export const fetchCurrentUser = async () => {
 
   console.log(
     "fetchCurrentUser: Successfully retrieved user details",
-    gotUser.data
+    gotUser.data,
   );
   const currentUserOk: UserStore["currentUser"] = {
     type: "LoggedIn",

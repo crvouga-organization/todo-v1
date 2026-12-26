@@ -14,7 +14,7 @@ const repo: Repo = {
     userById.delete(params.userId);
     passwordByUserId.delete(params.userId);
     const foundSession = Array.from(sessionById.values()).filter(
-      (session) => session.userId === params.userId
+      (session) => session.userId === params.userId,
     )[0];
     if (foundSession) {
       sessionById.delete(foundSession.id);
@@ -38,7 +38,7 @@ const repo: Repo = {
 
     findOneByEmailAddress: async (params) => {
       const found = Array.from(userById.values()).filter(
-        (user) => user.emailAddress === params.emailAddress
+        (user) => user.emailAddress === params.emailAddress,
       )[0];
 
       if (!found) {
